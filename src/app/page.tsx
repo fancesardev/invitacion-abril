@@ -25,7 +25,7 @@ const EVENT_ADDRESS = "Blas Rosales 23";
 const EVENT_CITY = "";
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Salon+De+Lorenzo+Blas+Rosales+23+Alte+Brown";
-const PHOTO_FOLDER_URL = "https://photos.google.com/share/your-link-here";
+const PHOTO_FOLDER_URL = "https://photos.app.goo.gl/ra3MzF72PsHpftrm7";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
